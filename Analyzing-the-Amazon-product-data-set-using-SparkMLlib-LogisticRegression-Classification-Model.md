@@ -1,6 +1,6 @@
 # Analysing  Amazon DataSet using SparkMLlib
 
-In this tutorial, we set out to analyze the  Amazon product dataset using [SparkMLlib](https://spark.apache.org/docs/2.0.2/ml-guide.html). The training data set includes ASIN, Brand Name, Category Name, Product Title, Image URL. For a detailed description of the Amazon product data, the reader can refer to Julian McAuley [webpage](http://snap.stanford.edu/data/amazon/productGraph/) about the Amazon review data. 
+In this tutorial, we set out to analyze the  Amazon product dataset using [SparkMLlib](https://spark.apache.org/docs/2.0.2/ml-guide.html). The training data set includes ASIN, Brand Name, Category Name, Product Title, Image URL. For a detailed description of the Amazon product data, the reader can refer to Julian McAuley [webpage](http://snap.stanford.edu/data/amazon/productGraph/). 
 
 For the purpose of our analyses, the following key features and label are defined:
 
@@ -30,9 +30,15 @@ It is worth noting that for the Amazon product data, the features and label are 
 
 * Reading the data and exploring the feature characteristics
 
-Typically, most data are saved as a file in JSON or CSV. Hence, first is to have a quick preview of the data:
+Typically, most data are saved as a file in  CSV or JSON format. Hence, first is to have a quick preview of the data:
 
-![CSV](https://github.com/taiwotman/amazon-dataset/blob/master/Images/Categorical%20Features1.png
+CSV
+
+![CSV](https://github.com/taiwotman/amazon-dataset/blob/master/Images/Categorical%20Features1.png?raw=true)
+
+JSON
+
+![JSON](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/Categorical%20Features2.png)
 ...TO BE CONTINUED.
 
 References:
