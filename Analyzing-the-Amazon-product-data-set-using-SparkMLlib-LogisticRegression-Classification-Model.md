@@ -10,7 +10,7 @@ For the purpose of our analyses, the following key features and label are define
 3. Title: Title of the product
 4. ImageUrl: Url of the product image
 
-### Label to use
+### Label 
 
 5. CategoryName: Name of the category.
 
