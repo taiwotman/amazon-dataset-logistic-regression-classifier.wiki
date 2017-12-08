@@ -22,12 +22,16 @@ It is worth noting that for the Amazon product data, the features and label are 
 
 
  To accomplish this objective, the following main steps are required:
- * Creating a Scala object and relevant functions for the classification
  * Reading the models and exploring the feature characteristics
  * Model transformation
  * Creating a pipeline
  * Train and test the model
  * Evaluating the model
+
+* Reading the data and exploring the feature characteristics
+
+Typically, most data are saved as a file in JSON or CSV. Hence, first is to have a quick preview of the data:
+
 
 ...TO BE CONTINUED.
 
