@@ -32,7 +32,7 @@ It is worth noting that for the Amazon product data, the features and label are 
 
 Typically, most data are saved as a file in JSON or CSV. Hence, first is to have a quick preview of the data:
 
-
+![CSV](https://github.com/taiwotman/amazon-dataset/blob/master/Images/Categorical%20Features1.png
 ...TO BE CONTINUED.
 
 References:
