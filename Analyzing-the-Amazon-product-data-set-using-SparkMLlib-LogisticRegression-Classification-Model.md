@@ -14,7 +14,7 @@ For the purpose of our analyses, the following key features and label are define
 
 5. CategoryName: Name of the category.
 
-It is noteworthy that the features and labels are mainly categorical in nature; hence it would be necessary to employ convert to numerical that the machine understands. In a short while, we would get to that.
+It is noteworthy that the features and labels are mainly categorical in nature; hence it would be necessary to  convert them to a numerical type that the machine understands. In a short while, we would get to this.
 
 The objective is using Scala programming language to write a classifier utilizing all the product features provided in the training file. To accomplish this objective, the following main steps are required:
  * Creating a Scala object and relevant functions for the classification
