@@ -14,14 +14,26 @@ For the purpose of our analyses, the following key features and label are define
 
 5. CategoryName: Name of the category.
 
-It is noteworthy that the features and labels are mainly categorical in nature; hence it would be necessary to  convert them to a numerical type that the machine understands. In a short while, we would get to this.
+Our objective is to use Scala programming language to write a classifier utilizing all the product features provided in the training data set and to use them to test an unseen data set without a category label.  In machine learning and statistics(MLS), classification is defined as identifying to which of a set of categories a new observation belongs, on the basis of a training set of data containing observations (or instances) whose category membership is known. 
 
-The objective is using Scala programming language to write a classifier utilizing all the product features provided in the training file. To accomplish this objective, the following main steps are required:
+There could be several reasons for performing classification using the Amazon data set such as to have a better understanding of the customers' reviews beyond what can be seen from just computing the summary statistics. It may also help know how the product's features are related to customers' choices based on the categories of foods, clothes, musical instruments,  electronics etc.
+
+It is worth noting that for the Amazon product data, the features and label are mainly categorical in nature; hence it would be necessary to convert them to a numerical type that the machine understands. In a short while, we would get to this.
+
+
+ To accomplish this objective, the following main steps are required:
  * Creating a Scala object and relevant functions for the classification
  * Reading the models and exploring the feature characteristics
  * Model transformation
  * Creating a pipeline
  * Train and test the model
  * Evaluating the model
+
+...TO BE CONTINUED.
+
+References:
+R. He, J. McAuley. Modeling the visual evolution of fashion trends with one-class collaborative filtering. WWW, 2016
+J. McAuley, C. Targett, J. Shi, A. van den Hengel. Image-based recommendations on styles and substitutes. SIGIR, 2015
+C. Sun, Q. Du., and G., Tian Exploiting Product Related Review Features for Fake Review Detection,2015
         
         
