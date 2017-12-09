@@ -6,10 +6,10 @@ In the model transformation, the model features would often need to be transform
 For our Amazon product set, we would consider the electronic items for our classifier model. The following steps will form our TODO list.
 
 
-    ` TODO: Transformation`
+       TODO: Transformation
 
-        `StringIndexer()`
-        `SQLTransformer()`
-        `VectorAssembler()`
-        `Normalizer()`
+        StringIndexer()
+        SQLTransformer()
+        VectorAssembler()
+        Normalizer()
  
