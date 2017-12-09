@@ -71,7 +71,7 @@ To read CSV file, all you have to do is write
     `.option("mode", "DROPMALFORMED")`
     `.load(csv_file)`
 
-And if it is for JSON file
+And if JSON file
 
 `val df= spark.read.json(json_file)`
 
