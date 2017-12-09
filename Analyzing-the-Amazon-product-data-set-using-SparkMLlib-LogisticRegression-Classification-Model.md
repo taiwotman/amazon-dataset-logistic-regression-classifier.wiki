@@ -88,7 +88,8 @@ And then we can finally explore the data characteristics
 Now what? It seems this page is getting too long; so I will end here and continue the next topic on a new page. 
 Thanks for reading and see you there!
 
-References:
+
+**References:**
 
 R. He, J. McAuley. Modeling the visual evolution of fashion trends with one-class collaborative filtering. WWW, 2016
 
