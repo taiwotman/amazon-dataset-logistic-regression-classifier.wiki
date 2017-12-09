@@ -13,3 +13,73 @@ For our Amazon product set, we would consider the electronic items for our class
         VectorAssembler()
         Normalizer()
  
+
+From the dataset that was displayed based on the schema, we see that all our selected variables are categorical. Hence, we set out to implement a Singleton by defining a function StringIndexer() given as:
+
+>  def stringIndex(input: String, output: String) = {
+>     new StringIndexer()
+>       .setInputCol(input)
+>       .setOutputCol(output)
+>       .setHandleInvalid("keep") }
+
+The StringIndexer takes String categorical input column and transforms it into numerical (Double) value.
+
+Next, we create a trait called `Dataprocess `to perform the SQL transformation for both the train and test `dataframe`. Note that the test data lacks the category column and our go is to predict this column for each of the row samples.
+
+    
+     trait DataProcessor {
+       def mainDataProcessor():DataFrame
+      }
+
+      class trainDataProcessor(data:DataFrame ) extends DataProcessor
+      {
+
+
+        def mainDataProcessor =
+        //Index each columns of the training data as numeric
+        {
+
+          val asinIndexed = stringIndex("ASIN", "ASINIndex").fit(data).transform(data)
+          val brandNameIndex = stringIndex("BrandName", "BrandNameIndex").fit(asinIndexed).transform(asinIndexed)
+          val titleNameIndex = stringIndex("Title", "TitleNameIndex").fit(brandNameIndex).transform(brandNameIndex)
+          val imageUrlIndex = stringIndex("ImageUrl", "ImageUrlIndex").fit(titleNameIndex).transform(titleNameIndex)
+          val catergoryNameIndex = stringIndex("CategoryName", "CategoryNameIndex").fit(imageUrlIndex).transform(imageUrlIndex)
+
+          val amzBasicTransformation = new SQLTransformer()
+            .setStatement("""
+          SELECT  ASINIndex, BrandNameIndex, TitleNameIndex, ImageUrlIndex, CategoryNameIndex
+          FROM __THIS__
+
+        """)
+
+         amzBasicTransformation.transform(catergoryNameIndex )
+
+          }
+     }
+
+
+      class testDataProcessor(data:DataFrame ) extends DataProcessor
+      {
+       def mainDataProcessor =
+         //Index each columns of the training data as numeric
+       {
+
+         val asinIndexed = stringIndex("ASIN", "ASINIndex").fit(data).transform(data)
+         val brandNameIndex = stringIndex("BrandName", "BrandNameIndex").fit(asinIndexed).transform(asinIndexed)
+         val titleNameIndex = stringIndex("Title", "TitleNameIndex").fit(brandNameIndex).transform(brandNameIndex)
+         val imageUrlIndex = stringIndex("ImageUrl", "ImageUrlIndex").fit(titleNameIndex).transform(titleNameIndex)
+
+        val amzlineBasicTransformation = new SQLTransformer()
+        .setStatement("""
+          SELECT  ASINIndex, BrandNameIndex, TitleNameIndex, ImageUrlIndex
+          FROM __THIS__
+
+        """)
+
+        amzlineBasicTransformation.transform(imageUrlIndex )
+
+       }
+      }
+
+
+...TO BE CONTINUED
