@@ -39,6 +39,21 @@ CSV
 JSON
 
 ![JSON](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/Categorical%20Features2.png)
+
+Next, we would get the file location and set up spark session builder to read the file.
+
+`var dir = "****/amazon_dataset"`
+
+`val csv_file = dir + "data.csv"`
+`val json_file = dir + "data.json"`
+
+`val spark = SparkSession.builder().master("local").appName("My ML project").config("spark.some.config.option", "").getOrCreate()`
+
+`import spark.implicits._`
+
+
+
+
 ...TO BE CONTINUED.
 
 References:
