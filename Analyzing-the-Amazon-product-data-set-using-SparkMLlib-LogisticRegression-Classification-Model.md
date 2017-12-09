@@ -66,9 +66,13 @@ _Note:_ The spark implicit statement is for implicit conversions like converting
 To read CSV file, all you have to do is write
 
  `val df = spark.read`
+
     `.format("csv")`
+
     `.option("header", "true") //reading the headers`
+
     `.option("mode", "DROPMALFORMED")`
+
     `.load(csv_file)`
 
 And if JSON file
