@@ -45,12 +45,35 @@ Next, we would get the file location and set up spark session builder to read th
 `var dir = "****/amazon_dataset"`
 
 `val csv_file = dir + "data.csv"`
+
 `val json_file = dir + "data.json"`
 
 `val spark = SparkSession.builder().master("local").appName("My ML project").config("spark.some.config.option", "").getOrCreate()`
 
 `import spark.implicits._`
 
+You would have to put all these lines of code in a scala object and make the required imports e.g
+
+`import org.apache.spark.sql.SparkSession`
+
+`object amazon extends App`
+`{`
+
+`}`
+
+_Note:_ The spark implicit statement is for implicit conversions like converting RDDs to DataFrames
+
+To read CSV file, all you have to do is write
+
+ `val df = spark.read`
+    `.format("csv")`
+    `.option("header", "true") //reading the headers`
+    `.option("mode", "DROPMALFORMED")`
+    `.load(csv_file)`
+
+And if it is for JSON file
+
+`val df= spark.read.json(json_file)`
 
 
 
