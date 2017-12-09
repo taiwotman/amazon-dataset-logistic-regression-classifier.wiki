@@ -75,9 +75,16 @@ And if JSON file
 
 `val df= spark.read.json(json_file)`
 
+And then we can finally explore the data characteristics
+  ` val numOfRowsToShow =10  //change this as you prefer.`
+
+   `df.show(numOfRowsToShow)`
+
+   `df.describe().show(numOfRowsToShow)`
+
+   `df.printSchema()`
 
 
-...TO BE CONTINUED.
 
 References:
 
