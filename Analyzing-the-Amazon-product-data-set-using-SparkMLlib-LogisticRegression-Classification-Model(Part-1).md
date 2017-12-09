@@ -86,6 +86,8 @@ And then we can finally explore the data characteristics
 
    `df.printSchema()`
 
+![](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/Categorical%20features3.png)
+
 Now what? It seems this page is getting too long; so I will end here and continue the next topic on a new page. 
 Thanks for reading and see you there!
 
