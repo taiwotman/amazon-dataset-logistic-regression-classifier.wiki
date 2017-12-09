@@ -82,4 +82,12 @@ Next, we create a trait called `Dataprocess `to perform the SQL transformation f
       }
 
 
+Let's assume that there are  `training_df` and `testing_df` that contain our train and test data such that we can pass them as parameters into our `trainDataProcessor` and `trainDataProcessor` respectively.
+
+`val trainProcessed = new trainDataProcessor(training_df) `
+
+`val testProcessed = new testDataProcessor(testing_df)`
+
+Now, let's focus mainly on the `trainProcessed` and we come to the testProcessed afterward.
+
 ...TO BE CONTINUED
