@@ -14,7 +14,7 @@ For the purpose of our analyses, the following key features and label are define
 
 5. CategoryName: Name of the category.
 
-Our objective is to use Scala programming language to write a classifier utilizing all the product features provided in the training data set and to use them to test an unseen data set without a category label.  In machine learning and statistics(MLS), classification is defined as identifying to which of a set of categories a new observation belongs, on the basis of a training set of data containing observations (or instances) whose category membership is known. 
+Our objective is to use Scala programming language to write a classifier utilizing key product features provided in the training data set and to use them to test an unseen data set without a category label.  In machine learning and statistics(MLS), classification is defined as identifying to which of a set of categories a new observation belongs, on the basis of a training set of data containing observations (or instances) whose category membership is known. 
 
 There could be several reasons for performing classification using the Amazon data set such as to have a better understanding of the customers' reviews beyond what can be seen from just computing the summary statistics. It may also help know how the product's features are related to customers' choices based on the categories of foods, clothes, musical instruments,  electronics etc.
 
