@@ -85,6 +85,8 @@ And then we can finally explore the data characteristics
 
    `df.printSchema()`
 
+Now what? It seems this page is getting too long; so I will end here and continue the next topic on a new page. 
+Thanks for reading and see you there!
 
 References:
 
