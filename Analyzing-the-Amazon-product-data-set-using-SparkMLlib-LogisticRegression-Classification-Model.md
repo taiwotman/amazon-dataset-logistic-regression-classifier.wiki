@@ -85,8 +85,6 @@ And then we can finally explore the data characteristics
    `df.printSchema()`
 
 
-
-
 References:
 
 R. He, J. McAuley. Modeling the visual evolution of fashion trends with one-class collaborative filtering. WWW, 2016
