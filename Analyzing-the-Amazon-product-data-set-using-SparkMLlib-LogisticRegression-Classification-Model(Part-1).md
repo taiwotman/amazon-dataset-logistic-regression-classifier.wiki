@@ -28,7 +28,8 @@ It is worth noting that for the Amazon product data, the features and label are 
  * Train and test the model
  * Evaluating the model
 
-* Reading the data and exploring the data characteristics
+
+### Reading the data and exploring the data characteristics
 
 Typically, most data are saved as a file in  CSV or JSON format. Hence, first is to have a quick preview of the data:
 
