@@ -1,1 +1,0 @@
-### Next:  [Model transformation](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-2))
