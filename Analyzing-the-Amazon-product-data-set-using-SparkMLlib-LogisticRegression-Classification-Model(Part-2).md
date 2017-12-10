@@ -96,8 +96,8 @@ trainProcessed.mainDataProcessor.printSchema()
 
 ![Model image](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/Model%20transformation.png)
 
-There we see the transformation with the Columns now Indexed as Double 
+In the diagram above, we can see the effect of our transformations on the training data frame  with the Columns now Indexed as Double 
 
-Now, let's focus mainly on the `trainProcessed` and we come to the test processed afterward.
+In the next section, we focus mainly on the `trainProcessed`.
 
 ...TO BE CONTINUED
