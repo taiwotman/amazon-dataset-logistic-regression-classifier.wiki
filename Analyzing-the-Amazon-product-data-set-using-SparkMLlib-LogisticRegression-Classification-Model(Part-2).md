@@ -94,9 +94,27 @@ trainProcessed.mainDataProcessor.show(10)  // show only top 10 row
 
 trainProcessed.mainDataProcessor.printSchema()
 
+***
+
+Train transformation
+
 ![Model image](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/Model%20transformation.png)
 
-In the diagram above, we can see the effect of our transformations on the training data frame  with the Columns now Indexed as Double 
+***
+
+In the diagram above, we can see the effect of our transformations on the training data frame  with the Columns now Indexed as Double.
+
+And below you find that for our test transformation.
+
+
+***
+
+Test tranformation 
+![Test transformation](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/Model%20transformation2.png)
+
+***
+
+Now, we see that in our test data, the category column is missing. Well, our goal as stated in Part 1 of this tutorial is to classify this column.
 
 In the next section, we focus mainly on the `trainProcessed`.
 
