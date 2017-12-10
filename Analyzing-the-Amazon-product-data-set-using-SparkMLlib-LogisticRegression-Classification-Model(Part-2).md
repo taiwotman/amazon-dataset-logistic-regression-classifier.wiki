@@ -1,9 +1,9 @@
 ### Model transformation
 In the [previous lesson](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-1)), we performed the basic steps of data exploration and characteristics assessment. These and the current lesson constitute important preprocessing steps before a model can be trained. 
 
-In the model transformation, the model features would often need to be transformed in a way that would be easy for the computer to process without error. Machines likes numbers and they do better with little or less noisiness in the data e.g. null and missing values, outliers etc.
+In the model transformation, the  features often need to be transformed in a way that would be easy for the computer to process without error. Machines likes numbers and they do better with little or less noisiness in the data e.g. null, missing values, outliers etc.
 
-The following steps will form our TODO list.
+The following steps form our TODO list.
 
 
        TODO: Transformation
@@ -24,7 +24,7 @@ From the dataset that was displayed based on the schema, we see that all our sel
 
 The StringIndexer takes String categorical input column and transforms it into numerical (Double) value.
 
-Next, we create a trait called `Dataprocess `to perform the SQL transformation for both the train and test `dataframe`. Note that the test data lacks the category column and our go is to predict this column for each of the row samples.
+Next, we create a trait called `Dataprocess `to perform the SQL transformation for both the train and test `dataframe`. Note that the test data lacks the category column and our goal is to predict this column for each of the row samples.
 
     
      trait DataProcessor {
