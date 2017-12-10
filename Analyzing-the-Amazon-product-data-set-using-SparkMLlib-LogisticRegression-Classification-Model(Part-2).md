@@ -69,14 +69,14 @@ Next, we create a trait called `Dataprocess `to perform the SQL transformation f
          val titleNameIndex = stringIndex("Title", "TitleNameIndex").fit(brandNameIndex).transform(brandNameIndex)
          val imageUrlIndex = stringIndex("ImageUrl", "ImageUrlIndex").fit(titleNameIndex).transform(titleNameIndex)
 
-        val amzlineBasicTransformation = new SQLTransformer()
+        val amzBasicTransformation = new SQLTransformer()
         .setStatement("""
           SELECT  ASINIndex, BrandNameIndex, TitleNameIndex, ImageUrlIndex
           FROM __THIS__
 
         """)
 
-        amzlineBasicTransformation.transform(imageUrlIndex )
+        amzBasicTransformation.transform(imageUrlIndex )
 
        }
       }
