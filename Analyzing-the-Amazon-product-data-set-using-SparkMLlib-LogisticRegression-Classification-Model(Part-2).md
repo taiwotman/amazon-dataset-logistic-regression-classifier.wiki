@@ -88,6 +88,13 @@ Let's assume that there are  `training_df` and `testing_df` that contain our tra
 
 `val testProcessed = new testDataProcessor(testing_df)`
 
-Now, let's focus mainly on the `trainProcessed` and we come to the testProcessed afterward.
+At every new step, it is always good to check if our model is doing just fine. So we make use of the following:
+
+trainProcessed.mainDataProcessor.show(10)  // show only top 10 row
+trainProcessed.mainDataProcessor.printSchema()
+
+
+
+Now, let's focus mainly on the `trainProcessed` and we come to the test processed afterward.
 
 ...TO BE CONTINUED
