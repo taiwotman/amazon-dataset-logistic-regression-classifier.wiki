@@ -1,5 +1,5 @@
 ### Model transformation
-In the [previous tutorial](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-1)), we performed the basic steps of data exploration and characteristics assessment. This step and the current one are important preprocessing steps before a model can be trained. 
+In the [previous tutorial](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-1)), we performed the basic steps of data exploration and characteristics assessment. These are important preprocessing steps before a model can be trained. 
 
 In the model transformation, the model features would often need to be transformed in a way that would be easy for the computer to process without error. Machines likes numbers and they do better with little or less noisiness in the data e.g. null and missing values, outliers etc.
 
