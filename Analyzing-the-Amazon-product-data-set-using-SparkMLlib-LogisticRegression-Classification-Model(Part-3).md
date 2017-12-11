@@ -14,7 +14,7 @@ Now, we can feel comfortable creating the VectorAssembler() transformer, whose p
 
 Th _Normalizer()_ helps us to standardize the values. This is done by taking the column created by the VectorAssembler, normalizing it and producing a new column.
 
-val normalizer = new Normalizer().setInputCol("featureVectors").setOutputCol("featuresNormalised")
+`val normalizer = new Normalizer().setInputCol("featureVectors").setOutputCol("featuresNormalised")`
 
 Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certainly, we would want it back to what we can relate with, which is as `CategoryName` with String (categorical) type. So, let's quietly add this `indexToString` feature transformer.
 
