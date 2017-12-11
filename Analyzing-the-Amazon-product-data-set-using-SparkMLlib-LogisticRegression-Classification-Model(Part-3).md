@@ -2,7 +2,7 @@
 
 In the [previous lesson](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-2)), in our _Transformation TODO_ list we implemented the StringIndexer() and SQLTransformer() transformers. In this lesson, we would implement the VectorAssembler() and Normalizer() and proceed to build our pipeline. Basically, a machine learning(ML) pipeline is a chain of input and output ML workflow comprising of _Transformer(s)_ and _Estimator(s)_. 
 
-First, we would declare our features as an Array of columns:
+First, let's declare our features as an Array of columns:
 
 `val features = Array("ASINIndex", "BrandNameIndex", "TitleNameIndex", "ImageUrlIndex")`
 
