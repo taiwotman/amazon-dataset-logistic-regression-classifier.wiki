@@ -31,3 +31,7 @@ Well, it is the LogisticRegression algorithm!
 Now, here is the brainteaser for the ML enthusiast: 
 
 _Why is the setMaxIter set to 2000?_
+
+And, our pipeline is ready:
+
+`val pipeline = new Pipeline().setStages(Array(categoryNameIndex,assembler,normalizer,lr,labelConverter ))`
