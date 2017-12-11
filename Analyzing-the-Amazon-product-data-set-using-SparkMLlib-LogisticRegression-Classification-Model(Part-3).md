@@ -34,7 +34,7 @@ Well, it is the LogisticRegression algorithm!
 
      lr.setFeaturesCol("featuresNormalised")
 
-Now, here is the brainteaser for the ML enthusiast: 
+Now, here is the brainteaser for the ML enthusiasts: 
 
 _Why is the setMaxIter set to 2000?_
 
