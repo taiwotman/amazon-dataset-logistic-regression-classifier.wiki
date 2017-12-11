@@ -6,13 +6,13 @@ First, we would declare our features as an Array of columns:
 
 `val features = Array("ASINIndex", "BrandNameIndex", "TitleNameIndex", "ImageUrlIndex")`
 
-Now, we can feel comfortable  creating the VectorAssembler() transformer, whose purpose is to assemble features into a vector. 
+Now, we can feel comfortable creating the VectorAssembler() transformer, whose purpose is to assemble features into a vector. 
 
 `val assembler = new VectorAssembler()`
 
 `.setInputCols(features).setOutputCol("featureVectors")`
 
-Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certainly, we would want it back to what we can relate with, which is as `CategoryName` with String (categorical) type.So, let's quietly add this `indexToString` feature transformer.
+Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certainly, we would want it back to what we can relate with, which is as `CategoryName` with String (categorical) type. So, let's quietly add this `indexToString` feature transformer.
 
 `// Convert indexed labels back to original labels.`
 
@@ -21,7 +21,7 @@ Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certa
 `        .setOutputCol("predictedLabel")`
 `        .setLabels(categoryNameIndex.labels)`
 
-Our final step before we build the much expected pipeline is to define our Estimator. Guess what the Estimator is?
+Our final step before we build the much-expected pipeline is to define our Estimator. Guess what the Estimator is?
 Well, it is the LogisticRegression algorithm! 
 
      val lr = new LogisticRegression().setMaxIter(2000)
