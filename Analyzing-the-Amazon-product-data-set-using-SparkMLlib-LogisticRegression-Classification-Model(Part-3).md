@@ -12,7 +12,7 @@ Now, we can feel comfortable  creating the VectorAssembler() transformer, whose 
 
 `.setInputCols(features).setOutputCol("featureVectors")`
 
-Recall that the `CategoryNameIndex` column is a Double type, but certainly we would want it back to what we can relate with, which is as `CategoryName` with String type.So, let's quietly add this `indexToString` feature transformer.
+Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certainly, we would want it back to what we can relate with, which is as `CategoryName` with String (categorical) type.So, let's quietly add this `indexToString` feature transformer.
 
 `// Convert indexed labels back to original labels.`
 
