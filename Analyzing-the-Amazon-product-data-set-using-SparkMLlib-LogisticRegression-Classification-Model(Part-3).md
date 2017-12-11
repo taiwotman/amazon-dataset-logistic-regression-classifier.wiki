@@ -8,7 +8,9 @@ First, we would declare our features as an Array of columns:
 
 Now, we can feel comfortable  creating the VectorAssembler() transformer, whose purpose is to assemble features into a vector. 
 
-`val assembler = new VectorAssembler().setInputCols(features).setOutputCol("featureVectors")`
+`val assembler = new VectorAssembler()`
+
+`.setInputCols(features).setOutputCol("featureVectors")`
 
 Recall that the `CategoryNameIndex` column is a Double, but certainly we would want it back to what we can relate with, which is as `CategoryName`.So, let's quietly add this `indexToString` feature transformer.
 
