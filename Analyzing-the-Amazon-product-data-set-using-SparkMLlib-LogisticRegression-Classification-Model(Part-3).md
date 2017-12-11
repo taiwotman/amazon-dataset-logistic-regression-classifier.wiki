@@ -1,3 +1,19 @@
 ### Creating the model pipeline
 
 In the [previous lesson](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-2)), in our _Transformation TODO_ list we implement the StringIndexer() and SQLTransformer. In this lesson, we would implement the VectorAssembler() and Normalizer(). Basically, a machine learning(ML) pipeline is a chain of input and output ML workflow comprising of _Transformers_ and _Estimators_. 
+
+First, we would declare our features as an Array of columns:
+
+`val features = Array("ASINIndex", "BrandNameIndex", "TitleNameIndex", "ImageUrlIndex")`
+
+Now, we can feel comfortable  to create the VectorAssembler() transformer. Its purpose is to assemble features into a vector. 
+
+`val assembler = new VectorAssembler().setInputCols(features).setOutputCol("featureVectors")`
+
+Recall that the `CategoryNameIndex` column is a Double, but certainly we would want it back to what we can relate with, which is as `CategoryName`.So, let's quietly add this `indexToString` feature transformer.
+
+`// Convert indexed labels back to original labels.`
+` val labelConverter = new IndexToString()`
+`        .setInputCol("prediction")`
+`        .setOutputCol("predictedLabel")`
+`        .setLabels(categoryNameIndex.labels)`
