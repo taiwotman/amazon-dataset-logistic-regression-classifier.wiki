@@ -13,7 +13,21 @@ Now, we can feel comfortable  to create the VectorAssembler() transformer. Its p
 Recall that the `CategoryNameIndex` column is a Double, but certainly we would want it back to what we can relate with, which is as `CategoryName`.So, let's quietly add this `indexToString` feature transformer.
 
 `// Convert indexed labels back to original labels.`
+
 ` val labelConverter = new IndexToString()`
 `        .setInputCol("prediction")`
 `        .setOutputCol("predictedLabel")`
 `        .setLabels(categoryNameIndex.labels)`
+
+Our final step before we build the much expected pipeline is to define our Estimator. Guess what the Estimator is?
+Well, it is the LogisticRegression algorithm! 
+
+     val lr = new LogisticRegression().setMaxIter(2000)
+
+     lr.setLabelCol("CategoryNameIndex")
+
+     lr.setFeaturesCol("featuresNormalised")
+
+Now, here is the brainteaser for the ML enthusiast: 
+
+_Why is the setMaxIter set to 2000?_
