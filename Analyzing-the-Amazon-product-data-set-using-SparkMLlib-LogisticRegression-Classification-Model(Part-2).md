@@ -114,7 +114,7 @@ Test tranformation
 
 ***
 
-Now, we see that in our test data the category column is missing. Well, our goal as stated in [Part 1](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-1)) of this tutorial is to predict the category names on the basics of the features we have.
+Now, we see that our test dataframe is missing the category column. Well, our goal as stated in [Part 1](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-1)) of this tutorial is to predict the category names on the basics of the features we have.
 
 In the next lesson, we will continue with our transformation but this time, our main focus will be towards building our model pipeline.
 
