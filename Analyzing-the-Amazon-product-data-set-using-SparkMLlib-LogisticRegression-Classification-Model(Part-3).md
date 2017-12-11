@@ -36,7 +36,7 @@ Well, it is the LogisticRegression algorithm!
 
 Now, here is the brainteaser for the ML enthusiasts: 
 
-_Why is the setMaxIter set to 2000?_
+_Why is the parameter of `setMaxIter` set to 2000?_
 
 Voila! our pipeline is ready:
 
