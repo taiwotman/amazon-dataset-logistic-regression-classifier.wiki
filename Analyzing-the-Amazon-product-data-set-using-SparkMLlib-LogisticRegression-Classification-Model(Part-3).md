@@ -34,4 +34,6 @@ _Why is the setMaxIter set to 2000?_
 
 And, our pipeline is ready:
 
-`val pipeline = new Pipeline().setStages(Array(categoryNameIndex,assembler,normalizer,lr,labelConverter ))`
+`val pipeline = new Pipeline()`
+
+`.setStages(Array(categoryNameIndex,assembler,normalizer,lr,labelConverter ))`
