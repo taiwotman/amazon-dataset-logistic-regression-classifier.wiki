@@ -118,3 +118,4 @@ Now, we see that our test dataframe is missing the category column. Well, our go
 
 In the next lesson, we will continue with our transformation but this time, our main focus will be towards building our model pipeline.
 
+### Next: [Building the Model Pipeline](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-3))
