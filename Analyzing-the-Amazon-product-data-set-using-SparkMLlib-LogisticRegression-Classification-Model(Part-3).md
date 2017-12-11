@@ -6,7 +6,7 @@ First, we would declare our features as an Array of columns:
 
 `val features = Array("ASINIndex", "BrandNameIndex", "TitleNameIndex", "ImageUrlIndex")`
 
-Now, we can feel comfortable  to create the VectorAssembler() transformer. Its purpose is to assemble features into a vector. 
+Now, we can feel comfortable  creating the VectorAssembler() transformer, whose purpose is to assemble features into a vector. 
 
 `val assembler = new VectorAssembler().setInputCols(features).setOutputCol("featureVectors")`
 
