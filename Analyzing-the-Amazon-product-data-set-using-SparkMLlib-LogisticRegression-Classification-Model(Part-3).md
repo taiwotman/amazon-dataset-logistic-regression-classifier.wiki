@@ -1,6 +1,6 @@
 ### Creating the model pipeline
 
-In the [previous lesson](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-2)), in our _Transformation TODO_ list we implement the StringIndexer() and SQLTransformer. In this lesson, we would implement the VectorAssembler() and Normalizer(). Basically, a machine learning(ML) pipeline is a chain of input and output ML workflow comprising of _Transformers_ and _Estimators_. 
+In the [previous lesson](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-2)), in our _Transformation TODO_ list we implemented the StringIndexer() and SQLTransformer. In this lesson, we would implement the VectorAssembler() and Normalizer(). Basically, a machine learning(ML) pipeline is a chain of input and output ML workflow comprising of _Transformers_ and _Estimators_. 
 
 First, we would declare our features as an Array of columns:
 
