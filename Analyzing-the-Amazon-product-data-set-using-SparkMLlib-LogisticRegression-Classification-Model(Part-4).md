@@ -7,7 +7,7 @@ If you recall the `testProcessed` discussed in [Part 2](https://github.com/taiwo
  
 `val predictions = model.transform(testProcessed.mainDataProcessor)`
 
-Voila, we have successfully trained and test our model. And, the magic we have been waiting for is to show the category for the test data. This we do by using the following:
+Voila! we have successfully trained and test our model. And, the magic we have been waiting for is to show the category for the test data. This we do by using the following:
 
 `predictions.select("prediction",  "predictedLabel").show(20)`
 
