@@ -3,7 +3,7 @@ In the [previous lesson](https://github.com/taiwotman/amazon-dataset/wiki/Analyz
 
 `val model = pipeline.fit(trainProcessed.mainDataProcessor)`
 
-Recall the `testProcessed` in Part 2; well, now to make our prediction, we need to apply this to our model's transform function as follows:
+If you recall the `testProcessed` discussed in [Part 2](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-2)); well, now to make our prediction, we need to apply this to our model's transform function as follows:
  
 `val predictions = model.transform(testProcessed.mainDataProcessor)`
 
