@@ -23,3 +23,5 @@ Noticed that we have the numeric prediction and the categorical predictedLabel a
 
 Also, we purposely limit our display to 20 samples. However,  to display the whole classification going into over 1000 samples, it might be better to write it into a filesystem - let me know how you go about doing this.
 
+In our final lesson, we will discuss the evaluation of the model. Thanks for reading and see you there!
+
