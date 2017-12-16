@@ -11,7 +11,15 @@ Voila, we have successfully trained and test our model. And, the magic we have b
 
 `predictions.select("prediction",  "predictedLabel").show(20)`
 
-Noticed that we have the numeric prediction and the categorical predictedLabel associated with it. Essentially, it is the PredictedLabel that is of interest to.
+
+***
+![Classification result](https://raw.githubusercontent.com/taiwotman/amazon-dataset/master/Images/training%20and%20testing%20.jpg)
+
+***
+
+
+
+Noticed that we have the numeric prediction and the categorical predictedLabel associated with it. Essentially, it is the PredictedLabel that is of interest to and we are able to obtain this on the basis of our IndexString() transformer.
 
 We purposely limit our display to 20. However,  to display the whole classification going into over 1000 samples, then it might be better to save this into a filesystem or database.
 
