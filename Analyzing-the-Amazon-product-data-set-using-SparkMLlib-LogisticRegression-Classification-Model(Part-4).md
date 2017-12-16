@@ -21,5 +21,5 @@ Voila, we have successfully trained and test our model. And, the magic we have b
 
 Noticed that we have the numeric prediction and the categorical predictedLabel associated with it. Essentially, it is the PredictedLabel that is of interest to and we are able to obtain this on the basis of our IndexToString(). transformer.
 
-Also, we purposely limit our display to 20 samples. However,  to display the whole classification going into over 1000 samples, then it might be better to save this into a filesystem or database.
+Also, we purposely limit our display to 20 samples. However,  to display the whole classification going into over 1000 samples, it might be better to save it into a filesystem or database.
 
