@@ -16,7 +16,7 @@ Th _Normalizer()_ helps us to standardize the values. This is done by taking the
 
 `val normalizer = new Normalizer().setInputCol("featureVectors").setOutputCol("featuresNormalised")`
 
-Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certainly, we would want it back to what we can relate with, which is as `CategoryName` with String (categorical) type. So, let's quietly add this `IndexToString()` feature transformer.
+Recall that the `CategoryNameIndex` column is a Double (numeric) type; but certainly, we would want it back to what we can relate with, which is as `CategoryName` with String (categorical) type. So, let's quietly add this `IndexToString()` transformer.
 
 `// Convert indexed labels back to original labels.`
 
