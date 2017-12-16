@@ -43,3 +43,5 @@ Voila! our pipeline is ready:
 `val pipeline = new Pipeline()`
 
 `.setStages(Array(categoryNameIndex,assembler,normalizer,lr,labelConverter ))`
+
+### Next: [Training and testing the model](https://github.com/taiwotman/amazon-dataset/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-4))
