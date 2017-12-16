@@ -2,3 +2,16 @@
 In the previous lesson, we created the model pipeline. It is noteworthy that our ML pipeline contains vital workflow comprising of the transformers and logistic regression estimator.  We would need to fit our processed training dataset unto this pipeline. So, we have:
 
 `val model = pipeline.fit(trainProcessed.mainDataProcessor)`
+
+Recall the `testProcessed` in Part 2; well, now to make our prediction, we need to apply this to our model's transform function as follows:
+ 
+`val predictions = model.transform(testProcessed.mainDataProcessor)`
+
+Voila, we have successfully trained and test our model. And, the magic we have been waiting for is to show the category for the test data. This we do by using the following:
+
+`predictions.select("prediction",  "predictedLabel").show(20)`
+
+Noticed that we have the numeric prediction and the categorical predictedLabel associated with it. Essentially, it is the PredictedLabel that is of interest to.
+
+We purposely limit our display to 20. However,  to display the whole classification going into over 1000 samples, then it might be better to save this into a filesystem or database.
+
