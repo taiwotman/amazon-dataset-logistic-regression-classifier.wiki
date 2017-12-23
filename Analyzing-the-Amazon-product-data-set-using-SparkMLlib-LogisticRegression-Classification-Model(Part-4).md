@@ -25,3 +25,4 @@ Also, we purposely limit our display to 20 samples. However,  to display the who
 
 In our final lesson, we will discuss the evaluation of the model. Thanks for reading and see you there!
 
+### Next: [Model evaluation](https://github.com/taiwotman/amazon-dataset-logistic-regression-classifier/wiki/Analyzing-the-Amazon-product-data-set-using-SparkMLlib-LogisticRegression-Classification-Model(Part-5))
