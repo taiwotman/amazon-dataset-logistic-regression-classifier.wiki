@@ -13,9 +13,9 @@ Next, is to determine the accuracy of the model as follows:
 
      val accuracy = evaluator.evaluate(predictions)
 
-As above, we print the test error to the console and neatly end the spark job with `spark.stop()`.
+We print the accuracy to the console and neatly end the spark job with `spark.stop()`.
 
-       println("Test Error = " + (1.0 - accuracy))
+       println("Accuracy= " + accuracy)
       
        spark.stop()
 
