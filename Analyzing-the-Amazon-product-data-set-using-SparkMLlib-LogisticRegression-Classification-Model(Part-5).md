@@ -2,7 +2,7 @@ In the [previous lesson](https://github.com/taiwotman/amazon-dataset-logistic-re
 
 ![Pipeline model](https://raw.githubusercontent.com/taiwotman/amazon-dataset-logistic-regression-classifier/master/Images/Evaluation%20model.jpg)
 
-To perform our model evaluation we used the following.
+The model evaluation is performed using:
 
      val evaluator = new MulticlassClassificationEvaluator()
        .setLabelCol("indexedLabel")
