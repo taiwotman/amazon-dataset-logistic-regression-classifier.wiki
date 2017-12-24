@@ -20,3 +20,8 @@ This takes the prediction column as input in order to measure the accuracy of th
 And, we print to the console our test eror.
 
    `Test Error = 0.935483870967742 `
+
+
+### Author's biography
+
+Taiwo Adetiloye is a software developer. He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. 
