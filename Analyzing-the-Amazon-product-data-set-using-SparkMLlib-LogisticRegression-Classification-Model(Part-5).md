@@ -24,7 +24,7 @@ And here is the output:
      Test Error = 0.935483870967742
 
 
-### Author's biography
+### Author's  biography
 
 Taiwo O. Adetiloye is a software developer that is passionate about developing cool software technologies which impact everything we do. He has many years of experience in data science. His favorite programming languages are  Go, Python and Scala. 
 
