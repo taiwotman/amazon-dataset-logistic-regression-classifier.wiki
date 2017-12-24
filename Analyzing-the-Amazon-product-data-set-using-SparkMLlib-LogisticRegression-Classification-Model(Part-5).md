@@ -17,7 +17,7 @@ This takes the prediction column as input in order to determine the accuracy of 
       
        spark.stop()
 
-Finally, here, we print the test error to the console and neatly end the spark job with `spark.stop()`.
+Finally, as above, we print the test error to the console and neatly end the spark job with `spark.stop()`.
 
    `Test Error = 0.935483870967742 `
 
