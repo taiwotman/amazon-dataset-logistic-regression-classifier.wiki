@@ -5,7 +5,7 @@ In the [previous lesson](https://github.com/taiwotman/amazon-dataset-logistic-re
 The model evaluation is performed using:
 
      val evaluator = new MulticlassClassificationEvaluator()
-       .setLabelCol("CategoryIndexed")
+       .setLabelCol("CategoryNameIndex")
        .setPredictionCol("prediction")
        .setMetricName("accuracy")
 
