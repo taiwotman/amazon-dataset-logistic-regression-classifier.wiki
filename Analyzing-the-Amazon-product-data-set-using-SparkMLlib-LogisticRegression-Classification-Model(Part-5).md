@@ -2,14 +2,14 @@ In the [previous lesson](https://github.com/taiwotman/amazon-dataset-logistic-re
 
 ![Pipeline model](https://raw.githubusercontent.com/taiwotman/amazon-dataset-logistic-regression-classifier/master/Images/Evaluation%20model.jpg)
 
-The model evaluation is performed using:
+In this lesson, we set out to evaluate our model. The model evaluation is performed using:
 
      val evaluator = new MulticlassClassificationEvaluator()
        .setLabelCol("CategoryNameIndex")
        .setPredictionCol("prediction")
        .setMetricName("accuracy")
 
-This is in order to determine the accuracy of the model as follows:  
+Next, is to determine the accuracy of the model as follows:  
 
      val accuracy = evaluator.evaluate(predictions)
 
