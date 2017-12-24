@@ -17,6 +17,6 @@ This takes the prediction column as input in order to measure the accuracy of th
       
        spark.stop()
 
-And we print to the console our test eror.
+And, we print to the console our test eror.
 
    `Test Error = 0.935483870967742 `
