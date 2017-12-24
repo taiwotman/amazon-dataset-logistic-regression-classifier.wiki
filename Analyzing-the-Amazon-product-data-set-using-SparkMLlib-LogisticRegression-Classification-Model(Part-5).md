@@ -9,15 +9,17 @@ The model evaluation is performed using:
        .setPredictionCol("prediction")
        .setMetricName("accuracy")
 
-This takes the prediction column as input in order to determine the accuracy of the model as follows:  
+This is in order to determine the accuracy of the model as follows:  
 
      val accuracy = evaluator.evaluate(predictions)
+
+Finally, as above, we print the test error to the console and neatly end the spark job with `spark.stop()`.
 
        println("Test Error = " + (1.0 - accuracy))
       
        spark.stop()
 
-Finally, as above, we print the test error to the console and neatly end the spark job with `spark.stop()`.
+And here is the output:
 
    `Test Error = 0.935483870967742 `
 
