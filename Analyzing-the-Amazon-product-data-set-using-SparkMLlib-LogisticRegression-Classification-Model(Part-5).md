@@ -9,7 +9,7 @@ To perform our model evaluation we used the following.
        .setPredictionCol("prediction")
        .setMetricName("accuracy")
 
-This takes the prediction column as input in order to determine the accuracy of the model as follows  
+This takes the prediction column as input in order to determine the accuracy of the model as follows:  
 
      val accuracy = evaluator.evaluate(predictions)
 
