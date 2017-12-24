@@ -24,4 +24,4 @@ And, we print to the console our test eror.
 
 ### Author's biography
 
-Taiwo O. Adetiloye is a software developer. He has many years of experience in machine learning and codes well in python and scala. He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. 
+Taiwo O. Adetiloye is a software developer passionate about developing cool software technologies with impact on everything we do. He has many years of experience in data science and codes well in python and scala. He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. 
