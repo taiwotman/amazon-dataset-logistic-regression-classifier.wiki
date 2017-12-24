@@ -21,7 +21,7 @@ We print the accuracy to the console and neatly end the spark job with `spark.st
 
 And here is the output:
 
-     Test Error = 0.935483870967742
+     Accuracy = 0.935483870967742
 
 
 ### Author's  biography
