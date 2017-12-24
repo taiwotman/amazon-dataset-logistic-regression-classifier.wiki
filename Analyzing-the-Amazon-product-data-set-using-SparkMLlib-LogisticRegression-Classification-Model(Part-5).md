@@ -26,4 +26,4 @@ And, we print to the console our test eror.
 
 Taiwo O. Adetiloye is a software developer that is passionate about developing cool software technologies which impact everything we do. He has many years of experience in data science. His favorite programming languages are  Go, Python and Scala. 
 
-He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. He can be reached at taiwo.adetiloye@gmail.com and will only respond to relevant matters.
+He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. He can be reached at taiwo.adetiloye@gmail.com and will only respond to relevant email.
