@@ -2,7 +2,7 @@ In the [previous lesson](https://github.com/taiwotman/amazon-dataset-logistic-re
 
 ![Pipeline model](https://raw.githubusercontent.com/taiwotman/amazon-dataset-logistic-regression-classifier/master/Images/Evaluation%20model.jpg)
 
-In this lesson, we set out to evaluate our model. The model evaluation is performed using:
+In this final lesson, we set out to evaluate our model. The model evaluation is performed using:
 
      val evaluator = new MulticlassClassificationEvaluator()
        .setLabelCol("CategoryNameIndex")
@@ -13,7 +13,7 @@ Next, is to determine the accuracy of the model as follows:
 
      val accuracy = evaluator.evaluate(predictions)
 
-Finally, as above, we print the test error to the console and neatly end the spark job with `spark.stop()`.
+As above, we print the test error to the console and neatly end the spark job with `spark.stop()`.
 
        println("Test Error = " + (1.0 - accuracy))
       
