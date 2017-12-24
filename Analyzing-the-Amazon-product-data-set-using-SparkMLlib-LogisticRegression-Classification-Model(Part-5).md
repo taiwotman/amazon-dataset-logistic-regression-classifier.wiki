@@ -26,6 +26,6 @@ And here is the output:
 
 ### Author's  biography
 
-Taiwo O. Adetiloye is a software developer that is passionate about developing cool software technologies which impact everything we do. He has many years of experience in data science. His favorite programming languages are  Go, Python and Scala. 
+Taiwo O. Adetiloye is a software developer that he is passionate about developing cool software technologies which impact everything we do. He has many years of experience in data science. His favorite programming languages are  Go, Python and Scala. 
 
 He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. He can be reached at taiwo@mavencode.com and will only respond to a relevant email. Please, do not hesitate to stay connected on [LinkedIn](https://www.linkedin.com/in/taiwo-o-adetiloye-505a8023/).
