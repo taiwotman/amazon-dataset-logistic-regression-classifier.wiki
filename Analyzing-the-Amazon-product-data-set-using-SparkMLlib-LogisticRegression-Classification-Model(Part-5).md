@@ -21,7 +21,7 @@ Finally, as above, we print the test error to the console and neatly end the spa
 
 And here is the output:
 
-   `Test Error = 0.935483870967742 `
+     Test Error = 0.935483870967742
 
 
 ### Author's biography
