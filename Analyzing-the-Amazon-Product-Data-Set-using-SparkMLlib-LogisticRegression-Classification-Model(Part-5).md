@@ -26,8 +26,8 @@ And here is the output:
 
 
 ### About the Author
-Taiwo O. Adetiloye is a data science nerd, very interested in large-scale data processing and analytics using AI and ML frameworks like Spark, Keras, Tensorflow, and MxNet. Favorite programming languages are Scala, Python, and Go-lang.
+Taiwo O. Adetiloye is a data science nerd, very interested in large-scale data processing and analytics using AI and ML frameworks like Spark, Keras, Tensorflow, and MxNet. Favourite programming languages are Scala, Python, and Go-lang.
 
 He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. 
 
-You can reach me by email at taiwo@mavencode.com or connect with me on [LinkedIn](https://www.linkedin.com/in/taiwo-o-adetiloye-505a8023/).
+You can reach me by email at taiwo@mavencode.com or connect with me on [LinkedIn](https://www.linkedin.com/in/taiwo-o-adetiloye-ph-d-505a8023/).
