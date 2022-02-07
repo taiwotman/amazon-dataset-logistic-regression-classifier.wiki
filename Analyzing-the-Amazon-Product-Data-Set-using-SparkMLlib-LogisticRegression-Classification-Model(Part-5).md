@@ -30,4 +30,4 @@ Taiwo O. Adetiloye is a data science nerd, very interested in large-scale data p
 
 He is constantly developing himself as an information technologist working and acquiring new skill sets to help him in his career growth. He is a highly motivated individual, good communicator and great team player with a passion for creativity and a drive for excellence. 
 
-Visit my [website](https://taiwotman.github.io) for more
+Visit my [website](https://taiwotman.github.io) for more.
